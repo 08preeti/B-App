@@ -1,0 +1,85 @@
+.categories-container {
+  padding: 24px;
+}
+
+.categories-header {
+  margin-bottom: 24px;
+}
+
+.categories-header h1 {
+  color: #0f172a;
+  margin-bottom: 5px;
+}
+
+.categories-header p {
+  color: #64748b;
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.search-input,
+.category-select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  min-width: 250px;
+}
+
+.search-input:focus,
+.category-select:focus {
+  border-color: #10b981;
+}
+
+.bills-table-card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.bills-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bills-table thead {
+  background: #f1f5f9;
+}
+
+.bills-table th,
+.bills-table td {
+  text-align: left;
+  padding: 15px;
+}
+
+.bills-table td {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.empty-state {
+  padding: 30px;
+  text-align: center;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+  }
+
+  .search-input,
+  .category-select {
+    width: 100%;
+  }
+
+  .bills-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
